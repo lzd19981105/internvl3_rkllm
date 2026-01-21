@@ -1,0 +1,1 @@
+InternVL3-1B模型在rk3588上运行，支持OpenAI协议的API调用。
